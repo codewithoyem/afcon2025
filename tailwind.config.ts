@@ -83,9 +83,11 @@ export default {
         },
       },
       fontFamily: {
+        display: ["'Oxanium'", "cursive"],
+        body: ["'Space Grotesk'", "sans-serif"],
+        mono: ["'JetBrains Mono'", "monospace"],
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
-        mono: ["var(--font-mono)"],
       },
       keyframes: {
         "accordion-down": {
